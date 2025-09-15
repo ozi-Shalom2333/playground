@@ -1,0 +1,60 @@
+.sign-up-container{
+    min-height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sigup-form{
+    min-height: 50vh;
+    width: 400px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    padding: 2rem 1rem;
+    gap: 1rem;
+    align-items: center;
+    background: linear-gradient(
+      135deg,
+    rgba(255, 255, 255, 0.15),
+    rgba(255, 255, 255, 0.05)
+    );
+    backdrop-filter: blur(10px);
+}
+.sigup-form > h1{
+    width: 70%;
+
+}
+.sigup-form > input::placeholder {
+  color: #fff; 
+  opacity: 1;     
+}
+
+.sigup-form > input{
+    width: 70%;
+      background: linear-gradient(
+      135deg,
+    rgba(255, 255, 255, 0.15),
+    rgba(255, 255, 255, 0.05)
+    );
+    backdrop-filter: blur(20px);
+    padding: 1rem;
+    border-radius: 10px;
+    outline: none;
+    border: 1 solid  rgba(255, 255, 255, 1),;
+}
+.sigup-form > button{
+      background: linear-gradient(
+      90deg,
+    #B0B51B,
+    #289A55
+    );
+     width: 70%;
+     padding: 0.8rem 1rem;
+     border-radius: 10px;
+     font-size: 18px;
+     font-weight: 600;
+     border: none;
+     outline: none;
+     cursor: pointer;
+}
